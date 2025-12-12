@@ -1,0 +1,41 @@
+.nav-link active{
+color: #7C4EE4;
+
+}
+.d-flex{
+    background-color: #7C4EE4;
+    color: aliceblue;
+    border-radius: 2px;
+ }
+    .serach{
+        width: 20px;
+        margin-right: 20px;
+        margin-top:10px;
+        
+        
+    }
+    .my-btn{
+        color: #fff;
+    }
+    .my-blog {
+        color: #7C4EE4;
+    }
+    .header{
+        background-color: #7C4EE4;
+        color: #fff;
+        font-size: small;
+
+    }
+    .my-button{
+        background-color:#fff;
+        color:black;
+    }
+    .image{
+        display: flex;
+        
+        
+        
+    }
+    .body-img{
+        
+    }
